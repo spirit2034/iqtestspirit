@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spirit IQ Test</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <section class="topbar">
+      <div>
+        <p class="eyebrow">Spirit</p>
+        <h1>IQ Test</h1>
+      </div>
+      <div class="stats" aria-live="polite">
+        <div class="metric">
+          <span id="answeredCount">0</span>/<span id="totalCount">0</span>
+        </div>
+        <div class="metric timer" id="timerValue">00:00</div>
+      </div>
+    </section>
+
+    <div class="progress" aria-hidden="true">
+      <span id="progressFill"></span>
+    </div>
+
+    <section class="card" id="questionCard"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
